@@ -112,3 +112,10 @@ I use this as the rendering layer behind a faceless, systemized content pipeline
 ## Stack
 
 Remotion · React · TypeScript · Claude Code · Node.js
+
+---
+
+## About
+
+Built by **Zsofia Raffa** — GTM and AI growth expert with 15+ years of B2B marketing experience across EMEA.
+[zsofisticated.com](https://zsofisticated.com) · [LinkedIn](https://www.linkedin.com/in/zsofia-raffa)
