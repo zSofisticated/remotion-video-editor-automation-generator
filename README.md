@@ -117,5 +117,7 @@ Remotion · React · TypeScript · Claude Code · Node.js
 
 ## About
 
-Built by **Zsofia Raffa** — GTM and AI growth expert with 15+ years of B2B marketing experience across EMEA.
+A personal learning project by **Zsofia Raffa**, a B2B marketing and AI practitioner with 15+ years of experience across EMEA. It powers my own faceless content experiments.
 [zsofisticated.com](https://zsofisticated.com) · [LinkedIn](https://www.linkedin.com/in/zsofia-raffa)
+
+> Personal project. Not a commercial service and not affiliated with, or endorsed by, my employer.
